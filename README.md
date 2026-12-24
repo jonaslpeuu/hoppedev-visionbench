@@ -4,7 +4,51 @@
 
 > **Exploratory pilot completed December 24, 2026.** The dataset contains 20 CC0 photographs with source-title labels and predefined aliases. Independent visual adjudication is still required. Models receive the identical published English prompt and image bytes. All measurements are routed through OpenRouter rather than direct provider APIs.
 
-## Pilot results · December 24, 2026
+## Expanded pilot · December 24, 2026
+
+| Images | Configurations attempted | API requests | Full 20-image sets with responses | Zero failure sets |
+|---:|---:|---:|---:|---:|
+| 20 | 51 | 582 | 27 | 16 |
+
+All 6 free vision-input/text-output entries with declared output-cap support were probed; only the OpenRouter dynamic free router completed all 20 attempts. The other five had probe failures. The expanded run reported **$0.32200** in API costs and held **$0.12626** in estimated reserve for unreported attempts, not billed cost. All available raw attempts are retained, including timeouts and partial sets.
+
+The same 20 image bytes, frozen label aliases, and exact prompt were reused. The expanded protocol enables provider fallbacks and allows a 10% margin above listed price caps; it is not identical to the initial routing protocol. An endpoint name ending in “latest” is an alias and OpenRouter Free is a dynamic router, not one fixed model. A full test set may contain API failures, which count as incorrect. Do not rank incomplete sets or interpret the pilot as a general vision benchmark.
+
+| Model endpoint | Accuracy | Failure rate | USD / 1k images | Median ms |
+|---|---:|---:|---:|---:|
+| ~moonshotai/kimi-pro-latest | 95% | 0% | 0.5543 | 1207 |
+| inclusionai/lingsante-3.1-air-vl | 90% | 0% | 0.0686 | 856 |
+| xiaomi/mimo-v2.6-flash | 90% | 0% | 0.0705 | 769 |
+| nvidia/nemotron-3.5-super-vl | 90% | 0% | 0.1258 | 752.5 |
+| radixark/daisyrose-27b | 90% | 0% | 0.1927 | 700 |
+| ~google/gemini-helium-latest | 90% | 0% | 1.9323 | 3055 |
+| fireworks/ember-1 | 90% | 0% | 2.8335 | 1133 |
+| perplexity/sonar | 90% | 0% | 5.7460 | 1659.5 |
+| particle-ai/particle-1 | 85% | 0% | 0.0616 | 912 |
+| bytedance-seed/seed-2.0-mini | 85% | 0% | 0.2042 | 1563.5 |
+| nex-agi/nex-ic | 85% | 5% | 0.5524 | 1371 |
+| elorian/glimpse | 85% | 0% | 0.6280 | 938 |
+| qwen/qwen4-35b-a3b | 85% | 5% | — | 1363 |
+| google/gemma-3-4b-it | 80% | 10% | 0.0281 | 682.5 |
+| ~z-ai/glm-flash-latest | 80% | 0% | 0.0351 | 1211.5 |
+| ~openai/gpt-luna-latest | 80% | 0% | 0.0883 | 1104 |
+| meta-llama/llama-4-scout | 80% | 0% | 0.1108 | 1139 |
+| ~anthropic/claude-haiku-latest | 80% | 0% | 0.1403 | 1250 |
+| perceptron/perceptron-mk1.5 | 80% | 10% | 0.1597 | 1185.5 |
+| tencent/hy4 | 80% | 0% | 0.2393 | 4488.5 |
+| bytedance/ui-tars-1.5-7b | 60% | 5% | 0.0806 | 942.5 |
+| thinkingmachines/inkling-2-mini | 45% | 45% | 0.0302 | 3667.5 |
+| prism-ml/ternary-bonsai-2-9b | 45% | 50% | — | 1934 |
+| openrouter/free | 30% | 70% | — | 1744 |
+| scaledown/summarize | 30% | 70% | — | 16784 |
+| amazon/nova-lite-v1 | 25% | 70% | 0.0713 | 986.5 |
+| rekaai/reka-edge | 10% | 30% | 0.0692 | 909 |
+
+[Expanded summary](results/expanded/summary.json) · [Raw JSONL](results/expanded/records.jsonl) · [Full catalog and exclusions](results/expanded/catalog.json) · [Expanded runner](scripts/expanded.py)
+
+To reproduce, use the expanded workflow with a verified separately authorized limited key. The runner checks the remaining spending limit, reserves unreported costs, probes free endpoints and interleaves paid developer families until the time or budget ceiling is reached. Never rerun paid tests unintentionally.
+
+## Initial pilot results · December 24, 2026
 
 | Images | Configurations attempted | API requests | Configurations with responses | Zero failure batches |
 |---:|---:|---:|---:|---:|
