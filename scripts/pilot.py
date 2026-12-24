@@ -38,11 +38,17 @@ def dataset():
         license_name=md.get('LicenseShortName',{}).get('value','')
         license_url=md.get('LicenseUrl',{}).get('value','')
         if license_name.casefold() not in ('cc0','cc0 1.0') or 'creativecommons.org/publicdomain/zero/1.0' not in license_url:raise ValueError('CC0 metadata not confirmed for '+x['id'])
-        url=info.get('thumburl') or info['url']
-        if urllib.parse.urlparse(url).hostname!='upload.wikimedia.org':raise ValueError('Unexpected image host')
+        def valid_url(value):
+            if not isinstance(value,str):return None
+            value=urllib.parse.urljoin('https://commons.wikimedia.org/',value)
+            parsed=urllib.parse.urlparse(value)
+            if parsed.scheme=='https' and parsed.hostname and (parsed.hostname=='wikimedia.org' or parsed.hostname.endswith('.wikimedia.org')):return value
+            return None
+        url=valid_url(info.get('thumburl')) or valid_url(info.get('url'))
+        if not url:raise ValueError('Unexpected image hosts: '+str([urllib.parse.urlparse(str(info.get(k,''))).hostname for k in ('thumburl','url')]))
         req=urllib.request.Request(url,headers={'User-Agent':UA,'Accept':'image/*'})
         with urllib.request.urlopen(req,timeout=25) as resp:
-            if urllib.parse.urlparse(resp.url).hostname!='upload.wikimedia.org':raise ValueError('Unexpected image redirect')
+            if not valid_url(resp.url):raise ValueError('Unexpected image redirect host: '+str(urllib.parse.urlparse(resp.url).hostname))
             raw=resp.read(12*1024*1024+1)
         if len(raw)>12*1024*1024:raise ValueError('Image too large')
         img=ImageOps.exif_transpose(Image.open(io.BytesIO(raw))).convert('RGB');img.thumbnail((384,384),Image.Resampling.LANCZOS)

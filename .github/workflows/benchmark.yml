@@ -34,3 +34,5 @@ jobs:
             git commit -m "Publish VisionBench CC0 pilot artifacts"
             git push
           fi
+
+# Revision 2: normalize official Wikimedia thumbnail and original URLs.
