@@ -1,0 +1,1164 @@
+{
+  "status": "pilot",
+  "protocolVersion": "openrouter-expanded-1",
+  "datasetVersion": "cc0-20-pilot",
+  "promptSha256": "a3dd6e37018e32bb6be9385f095b78b28416b3a260e70cb44e481ea357ccf8f8",
+  "routing": "price sorted, provider fallback enabled, capped prices, output limited to 256",
+  "requestCount": 582,
+  "freeCatalogCount": 6,
+  "freeAttempted": 6,
+  "modelCount": 51,
+  "reportedSpendUsd": 0.3220031582,
+  "unreportedCostReserveUsd": 0.12625931032,
+  "budgetUsd": 0.45,
+  "results": [
+    {
+      "model": "Google: Gemma 4 26B A4B  (free)",
+      "modelId": "google/gemma-4-26b-a4b-it:free",
+      "provider": "OpenRouter / google",
+      "track": "openrouter",
+      "status": "partial",
+      "n": 1,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.7934567085261071
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": [],
+      "freeCatalog": true
+    },
+    {
+      "model": "Google: Gemma 4 31B (free)",
+      "modelId": "google/gemma-4-31b-it:free",
+      "provider": "OpenRouter / google",
+      "track": "openrouter",
+      "status": "partial",
+      "n": 1,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.7934567085261071
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": [],
+      "freeCatalog": true
+    },
+    {
+      "model": "NVIDIA: Nemotron 3 Nano Omni (free)",
+      "modelId": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "provider": "OpenRouter / nvidia",
+      "track": "openrouter",
+      "status": "partial",
+      "n": 1,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.7934567085261071
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": [],
+      "freeCatalog": true
+    },
+    {
+      "model": "NVIDIA: Nemotron 3.5 Super VL (free)",
+      "modelId": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "OpenRouter / nvidia",
+      "track": "openrouter",
+      "status": "partial",
+      "n": 1,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.7934567085261071
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": [],
+      "freeCatalog": true
+    },
+    {
+      "model": "Free Models Router",
+      "modelId": "openrouter/free",
+      "provider": "OpenRouter / openrouter",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.3,
+      "accuracyCI95": [
+        0.14547527396899385,
+        0.5189767762289793
+      ],
+      "correct": 6,
+      "costUsdPer1000": null,
+      "medianLatencyMs": 1744.0,
+      "p95LatencyMs": 14124,
+      "failureRate": 0.7,
+      "coverage": 0.3,
+      "routes": [
+        "Google AI Studio"
+      ],
+      "freeCatalog": true
+    },
+    {
+      "model": "Particle AI: Particle-1 (free)",
+      "modelId": "particle-ai/particle-1:free",
+      "provider": "OpenRouter / particle-ai",
+      "track": "openrouter",
+      "status": "partial",
+      "n": 1,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.7934567085261071
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": [],
+      "freeCatalog": true
+    },
+    {
+      "model": "OpenAI: GPT-6 Luna Pro (batch)",
+      "modelId": "openai/gpt-6-luna-pro:batch",
+      "provider": "OpenRouter / openai",
+      "track": "openrouter",
+      "status": "partial",
+      "n": 1,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.7934567085261071
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": [],
+      "freeCatalog": false
+    },
+    {
+      "model": "Anthropic: Claude Haiku 5.5 (batch)",
+      "modelId": "anthropic/claude-haiku-5.5:batch",
+      "provider": "OpenRouter / anthropic",
+      "track": "openrouter",
+      "status": "partial",
+      "n": 1,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.7934567085261071
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": [],
+      "freeCatalog": false
+    },
+    {
+      "model": "Google: Gemma 3 4B",
+      "modelId": "google/gemma-3-4b-it",
+      "provider": "OpenRouter / google",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.8,
+      "accuracyCI95": [
+        0.5839782779742401,
+        0.9193436467288
+      ],
+      "correct": 16,
+      "costUsdPer1000": 0.028100999999999998,
+      "medianLatencyMs": 682.5,
+      "p95LatencyMs": 1053,
+      "failureRate": 0.1,
+      "coverage": 0.9,
+      "routes": [
+        "DeepInfra",
+        "Parasail"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "Qwen: Qwen4 35B A3B",
+      "modelId": "qwen/qwen4-35b-a3b",
+      "provider": "OpenRouter / qwen",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.85,
+      "accuracyCI95": [
+        0.6395767041130426,
+        0.9476322080405041
+      ],
+      "correct": 17,
+      "costUsdPer1000": null,
+      "medianLatencyMs": 1363,
+      "p95LatencyMs": 3658,
+      "failureRate": 0.05,
+      "coverage": 0.9,
+      "routes": [
+        "Venice"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "provider": "OpenRouter / deepseek",
+      "track": "openrouter",
+      "status": "partial",
+      "n": 1,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.7934567085261071
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": [],
+      "freeCatalog": false
+    },
+    {
+      "model": "Mistral: Mistral 5 Nano",
+      "modelId": "mistralai/mistral-5-nano",
+      "provider": "OpenRouter / mistralai",
+      "track": "openrouter",
+      "status": "partial",
+      "n": 1,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.7934567085261071
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": [],
+      "freeCatalog": false
+    },
+    {
+      "model": "SpaceXSI: Grok 4.3 (batch)",
+      "modelId": "x-ai/grok-4.3:batch",
+      "provider": "OpenRouter / x-ai",
+      "track": "openrouter",
+      "status": "partial",
+      "n": 1,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.7934567085261071
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": [],
+      "freeCatalog": false
+    },
+    {
+      "model": "Amazon: Nova Lite 1.0",
+      "modelId": "amazon/nova-lite-v1",
+      "provider": "OpenRouter / amazon",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.25,
+      "accuracyCI95": [
+        0.11186005278940309,
+        0.4687050099580636
+      ],
+      "correct": 5,
+      "costUsdPer1000": 0.071325,
+      "medianLatencyMs": 986.5,
+      "p95LatencyMs": 1216,
+      "failureRate": 0.7,
+      "coverage": 0.3,
+      "routes": [
+        "Amazon Bedrock"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "Meta: Llama 4 Scout",
+      "modelId": "meta-llama/llama-4-scout",
+      "provider": "OpenRouter / meta-llama",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.8,
+      "accuracyCI95": [
+        0.5839782779742401,
+        0.9193436467288
+      ],
+      "correct": 16,
+      "costUsdPer1000": 0.11075499999999998,
+      "medianLatencyMs": 1139.0,
+      "p95LatencyMs": 1922,
+      "failureRate": 0.0,
+      "coverage": 1.0,
+      "routes": [
+        "DeepInfra"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "NVIDIA: Nemotron 3.5 Super VL",
+      "modelId": "nvidia/nemotron-3.5-super-vl",
+      "provider": "OpenRouter / nvidia",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.9,
+      "accuracyCI95": [
+        0.6989617935882066,
+        0.9721341060158468
+      ],
+      "correct": 18,
+      "costUsdPer1000": 0.125752,
+      "medianLatencyMs": 752.5,
+      "p95LatencyMs": 1740,
+      "failureRate": 0.0,
+      "coverage": 1.0,
+      "routes": [
+        "CoreWeave",
+        "Crusoe",
+        "Darkbloom",
+        "River"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "Tencent: Hy4",
+      "modelId": "tencent/hy4",
+      "provider": "OpenRouter / tencent",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.8,
+      "accuracyCI95": [
+        0.5839782779742401,
+        0.9193436467288
+      ],
+      "correct": 16,
+      "costUsdPer1000": 0.23934614999999998,
+      "medianLatencyMs": 4488.5,
+      "p95LatencyMs": 7760,
+      "failureRate": 0.0,
+      "coverage": 1.0,
+      "routes": [
+        "Tencent"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "Z.ai: GLM 5.3 Flash (batch)",
+      "modelId": "z-ai/glm-5.3-flash:batch",
+      "provider": "OpenRouter / z-ai",
+      "track": "openrouter",
+      "status": "partial",
+      "n": 1,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.7934567085261071
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": [],
+      "freeCatalog": false
+    },
+    {
+      "model": "MoonshotAI: Kimi K3.1 Pro (batch)",
+      "modelId": "moonshotai/kimi-k3.1-pro:batch",
+      "provider": "OpenRouter / moonshotai",
+      "track": "openrouter",
+      "status": "partial",
+      "n": 1,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.7934567085261071
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": [],
+      "freeCatalog": false
+    },
+    {
+      "model": "ByteDance: UI-TARS 7B ",
+      "modelId": "bytedance/ui-tars-1.5-7b",
+      "provider": "OpenRouter / bytedance",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.6,
+      "accuracyCI95": [
+        0.3865779423152061,
+        0.7811960325858074
+      ],
+      "correct": 12,
+      "costUsdPer1000": 0.08065,
+      "medianLatencyMs": 942.5,
+      "p95LatencyMs": 1193,
+      "failureRate": 0.05,
+      "coverage": 0.7,
+      "routes": [
+        "Parasail"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "ByteDance Seed: Seed-2.0-Mini",
+      "modelId": "bytedance-seed/seed-2.0-mini",
+      "provider": "OpenRouter / bytedance-seed",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.85,
+      "accuracyCI95": [
+        0.6395767041130426,
+        0.9476322080405041
+      ],
+      "correct": 17,
+      "costUsdPer1000": 0.20416499999999999,
+      "medianLatencyMs": 1563.5,
+      "p95LatencyMs": 2208,
+      "failureRate": 0.0,
+      "coverage": 1.0,
+      "routes": [
+        "Seed"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "Cohere: Command A+",
+      "modelId": "cohere/command-a-plus",
+      "provider": "OpenRouter / cohere",
+      "track": "openrouter",
+      "status": "partial",
+      "n": 1,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.7934567085261071
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": [],
+      "freeCatalog": false
+    },
+    {
+      "model": "Elorian: Glimpse",
+      "modelId": "elorian/glimpse",
+      "provider": "OpenRouter / elorian",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.85,
+      "accuracyCI95": [
+        0.6395767041130426,
+        0.9476322080405041
+      ],
+      "correct": 17,
+      "costUsdPer1000": 0.6279899999999999,
+      "medianLatencyMs": 938.0,
+      "p95LatencyMs": 1176,
+      "failureRate": 0.0,
+      "coverage": 0.95,
+      "routes": [
+        "Together"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "Fireworks: Ember-1",
+      "modelId": "fireworks/ember-1",
+      "provider": "OpenRouter / fireworks",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.9,
+      "accuracyCI95": [
+        0.6989617935882066,
+        0.9721341060158468
+      ],
+      "correct": 18,
+      "costUsdPer1000": 2.8335,
+      "medianLatencyMs": 1133.0,
+      "p95LatencyMs": 1280,
+      "failureRate": 0.0,
+      "coverage": 1.0,
+      "routes": [
+        "Fireworks"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "inclusionAI: LingSante 3.1 Air VL",
+      "modelId": "inclusionai/lingsante-3.1-air-vl",
+      "provider": "OpenRouter / inclusionai",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.9,
+      "accuracyCI95": [
+        0.6989617935882066,
+        0.9721341060158468
+      ],
+      "correct": 18,
+      "costUsdPer1000": 0.0685692,
+      "medianLatencyMs": 856.0,
+      "p95LatencyMs": 1036,
+      "failureRate": 0.0,
+      "coverage": 1.0,
+      "routes": [
+        "DeepInfra"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "Meta: Muse Ember 1.1",
+      "modelId": "meta/muse-ember-1.1",
+      "provider": "OpenRouter / meta",
+      "track": "openrouter",
+      "status": "partial",
+      "n": 1,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.7934567085261071
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": [],
+      "freeCatalog": false
+    },
+    {
+      "model": "MiniMax: MiniMax M3.1 Flash",
+      "modelId": "minimax/minimax-m3.1-flash",
+      "provider": "OpenRouter / minimax",
+      "track": "openrouter",
+      "status": "partial",
+      "n": 1,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.7934567085261071
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": [],
+      "freeCatalog": false
+    },
+    {
+      "model": "Nex AGI: Nex-IC",
+      "modelId": "nex-agi/nex-ic",
+      "provider": "OpenRouter / nex-agi",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.85,
+      "accuracyCI95": [
+        0.6395767041130426,
+        0.9476322080405041
+      ],
+      "correct": 17,
+      "costUsdPer1000": 0.55245,
+      "medianLatencyMs": 1371.0,
+      "p95LatencyMs": 1577,
+      "failureRate": 0.05,
+      "coverage": 0.95,
+      "routes": [
+        "Nex AGI"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "Particle AI: Particle-1",
+      "modelId": "particle-ai/particle-1",
+      "provider": "OpenRouter / particle-ai",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.85,
+      "accuracyCI95": [
+        0.6395767041130426,
+        0.9476322080405041
+      ],
+      "correct": 17,
+      "costUsdPer1000": 0.061568500000000005,
+      "medianLatencyMs": 912.0,
+      "p95LatencyMs": 1105,
+      "failureRate": 0.0,
+      "coverage": 1.0,
+      "routes": [
+        "Particle AI"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "Perceptron: Perceptron Mk1.5",
+      "modelId": "perceptron/perceptron-mk1.5",
+      "provider": "OpenRouter / perceptron",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.8,
+      "accuracyCI95": [
+        0.5839782779742401,
+        0.9193436467288
+      ],
+      "correct": 16,
+      "costUsdPer1000": 0.15973500000000002,
+      "medianLatencyMs": 1185.5,
+      "p95LatencyMs": 1207,
+      "failureRate": 0.1,
+      "coverage": 0.9,
+      "routes": [
+        "Perceptron"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "Perplexity: Sonar",
+      "modelId": "perplexity/sonar",
+      "provider": "OpenRouter / perplexity",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.9,
+      "accuracyCI95": [
+        0.6989617935882066,
+        0.9721341060158468
+      ],
+      "correct": 18,
+      "costUsdPer1000": 5.746,
+      "medianLatencyMs": 1659.5,
+      "p95LatencyMs": 2534,
+      "failureRate": 0.0,
+      "coverage": 1.0,
+      "routes": [
+        "Perplexity"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "PrismML: Ternary Bonsai 2 9B",
+      "modelId": "prism-ml/ternary-bonsai-2-9b",
+      "provider": "OpenRouter / prism-ml",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.45,
+      "accuracyCI95": [
+        0.25819502085709295,
+        0.6579179916924003
+      ],
+      "correct": 9,
+      "costUsdPer1000": null,
+      "medianLatencyMs": 1934,
+      "p95LatencyMs": 8167,
+      "failureRate": 0.5,
+      "coverage": 0.5,
+      "routes": [
+        "Darkbloom"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "RadixArk: DaisyRose 27B",
+      "modelId": "radixark/daisyrose-27b",
+      "provider": "OpenRouter / radixark",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.9,
+      "accuracyCI95": [
+        0.6989617935882066,
+        0.9721341060158468
+      ],
+      "correct": 18,
+      "costUsdPer1000": 0.19266,
+      "medianLatencyMs": 700.0,
+      "p95LatencyMs": 975,
+      "failureRate": 0.0,
+      "coverage": 1.0,
+      "routes": [
+        "DeepInfra"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "Reka Edge",
+      "modelId": "rekaai/reka-edge",
+      "provider": "OpenRouter / rekaai",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.1,
+      "accuracyCI95": [
+        0.027865893984153206,
+        0.30103820641179335
+      ],
+      "correct": 2,
+      "costUsdPer1000": 0.069215,
+      "medianLatencyMs": 909.0,
+      "p95LatencyMs": 1046,
+      "failureRate": 0.3,
+      "coverage": 0.5,
+      "routes": [
+        "Reka"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "ScaleDown: Summarize",
+      "modelId": "scaledown/summarize",
+      "provider": "OpenRouter / scaledown",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.3,
+      "accuracyCI95": [
+        0.14547527396899385,
+        0.5189767762289793
+      ],
+      "correct": 6,
+      "costUsdPer1000": null,
+      "medianLatencyMs": 16784.0,
+      "p95LatencyMs": 19621,
+      "failureRate": 0.7,
+      "coverage": 0.3,
+      "routes": [
+        "ScaleDown"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "StepFun: Step 3.7 Flash",
+      "modelId": "stepfun/step-3.7-flash",
+      "provider": "OpenRouter / stepfun",
+      "track": "openrouter",
+      "status": "partial",
+      "n": 1,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.7934567085261071
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": [],
+      "freeCatalog": false
+    },
+    {
+      "model": "Subquadratic: SubQ Savant 1.5",
+      "modelId": "subquadratic/subq-savant-1.5",
+      "provider": "OpenRouter / subquadratic",
+      "track": "openrouter",
+      "status": "partial",
+      "n": 1,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.7934567085261071
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": [],
+      "freeCatalog": false
+    },
+    {
+      "model": "Thinking Machines: Inkling 2 Mini",
+      "modelId": "thinkingmachines/inkling-2-mini",
+      "provider": "OpenRouter / thinkingmachines",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.45,
+      "accuracyCI95": [
+        0.25819502085709295,
+        0.6579179916924003
+      ],
+      "correct": 9,
+      "costUsdPer1000": 0.030239550000000004,
+      "medianLatencyMs": 3667.5,
+      "p95LatencyMs": 7012,
+      "failureRate": 0.45,
+      "coverage": 0.55,
+      "routes": [
+        "Darkbloom"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "Xiaomi: MiMo-V2.6-Flash",
+      "modelId": "xiaomi/mimo-v2.6-flash",
+      "provider": "OpenRouter / xiaomi",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.9,
+      "accuracyCI95": [
+        0.6989617935882066,
+        0.9721341060158468
+      ],
+      "correct": 18,
+      "costUsdPer1000": 0.070450265,
+      "medianLatencyMs": 769.0,
+      "p95LatencyMs": 1440,
+      "failureRate": 0.0,
+      "coverage": 1.0,
+      "routes": [
+        "Inworld",
+        "Venice"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "Anthropic: Claude Haiku Latest",
+      "modelId": "~anthropic/claude-haiku-latest",
+      "provider": "OpenRouter / ~anthropic",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.8,
+      "accuracyCI95": [
+        0.5839782779742401,
+        0.9193436467288
+      ],
+      "correct": 16,
+      "costUsdPer1000": 0.14032499999999998,
+      "medianLatencyMs": 1250.0,
+      "p95LatencyMs": 1454,
+      "failureRate": 0.0,
+      "coverage": 1.0,
+      "routes": [
+        "Amazon Bedrock",
+        "Anthropic",
+        "Azure",
+        "Claude Platform on AWS",
+        "Google"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "DeepSeek: DeepSeek Flash Latest (TEE)",
+      "modelId": "~deepseek/deepseek-flash-latest:tee",
+      "provider": "OpenRouter / ~deepseek",
+      "track": "openrouter",
+      "status": "partial",
+      "n": 1,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.7934567085261071
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": [],
+      "freeCatalog": false
+    },
+    {
+      "model": "Google: Gemini Helium Latest",
+      "modelId": "~google/gemini-helium-latest",
+      "provider": "OpenRouter / ~google",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.9,
+      "accuracyCI95": [
+        0.6989617935882066,
+        0.9721341060158468
+      ],
+      "correct": 18,
+      "costUsdPer1000": 1.9323000000000001,
+      "medianLatencyMs": 3055.0,
+      "p95LatencyMs": 6698,
+      "failureRate": 0.0,
+      "coverage": 1.0,
+      "routes": [
+        "Google",
+        "Google AI Studio"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "MoonshotAI: Kimi Pro Latest",
+      "modelId": "~moonshotai/kimi-pro-latest",
+      "provider": "OpenRouter / ~moonshotai",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.95,
+      "accuracyCI95": [
+        0.7638641064874331,
+        0.9911187805671268
+      ],
+      "correct": 19,
+      "costUsdPer1000": 0.5543,
+      "medianLatencyMs": 1207.0,
+      "p95LatencyMs": 6021,
+      "failureRate": 0.0,
+      "coverage": 1.0,
+      "routes": [
+        "KT"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "OpenAI: GPT Luna Latest",
+      "modelId": "~openai/gpt-luna-latest",
+      "provider": "OpenRouter / ~openai",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.8,
+      "accuracyCI95": [
+        0.5839782779742401,
+        0.9193436467288
+      ],
+      "correct": 16,
+      "costUsdPer1000": 0.08835,
+      "medianLatencyMs": 1104.0,
+      "p95LatencyMs": 1956,
+      "failureRate": 0.0,
+      "coverage": 1.0,
+      "routes": [
+        "Amazon Bedrock",
+        "Azure",
+        "Google",
+        "OpenAI"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "xAI: Grok Latest",
+      "modelId": "~x-ai/grok-latest",
+      "provider": "OpenRouter / ~x-ai",
+      "track": "openrouter",
+      "status": "partial",
+      "n": 13,
+      "accuracy": 0.7692307692307693,
+      "accuracyCI95": [
+        0.49743126004873084,
+        0.918206209075343
+      ],
+      "correct": 10,
+      "costUsdPer1000": 3.0023076923076926,
+      "medianLatencyMs": 2582,
+      "p95LatencyMs": 7133,
+      "failureRate": 0.0,
+      "coverage": 1.0,
+      "routes": [
+        "Amazon Bedrock",
+        "xAI"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "Z.ai: GLM Flash Latest",
+      "modelId": "~z-ai/glm-flash-latest",
+      "provider": "OpenRouter / ~z-ai",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.8,
+      "accuracyCI95": [
+        0.5839782779742401,
+        0.9193436467288
+      ],
+      "correct": 16,
+      "costUsdPer1000": 0.035114825,
+      "medianLatencyMs": 1211.5,
+      "p95LatencyMs": 1503,
+      "failureRate": 0.0,
+      "coverage": 1.0,
+      "routes": [
+        "Fireworks",
+        "Pareto Inference",
+        "Pearl Research"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "OpenAI: GPT-6.2 Sol",
+      "modelId": "openai/gpt-6.2-sol",
+      "provider": "OpenRouter / openai",
+      "track": "openrouter",
+      "status": "partial",
+      "n": 1,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.7934567085261071
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": [],
+      "freeCatalog": false
+    },
+    {
+      "model": "Anthropic: Claude Opus 5.6",
+      "modelId": "anthropic/claude-opus-5.6",
+      "provider": "OpenRouter / anthropic",
+      "track": "openrouter",
+      "status": "partial",
+      "n": 1,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.7934567085261071
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": [],
+      "freeCatalog": false
+    },
+    {
+      "model": "Google: Gemini 3.8 Flash",
+      "modelId": "google/gemini-3.8-flash",
+      "provider": "OpenRouter / google",
+      "track": "openrouter",
+      "status": "partial",
+      "n": 1,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.7934567085261071
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": [],
+      "freeCatalog": false
+    },
+    {
+      "model": "Qwen: Qwen3 VL 8B Instruct",
+      "modelId": "qwen/qwen3-vl-8b-instruct",
+      "provider": "OpenRouter / qwen",
+      "track": "openrouter",
+      "status": "partial",
+      "n": 4,
+      "accuracy": 0.75,
+      "accuracyCI95": [
+        0.3006360524426366,
+        0.9544139373553637
+      ],
+      "correct": 3,
+      "costUsdPer1000": null,
+      "medianLatencyMs": 1015,
+      "p95LatencyMs": 1164,
+      "failureRate": 0.25,
+      "coverage": 0.75,
+      "routes": [
+        "Parasail"
+      ],
+      "freeCatalog": false
+    },
+    {
+      "model": "DeepSeek: DeepSeek V4.1 Flash",
+      "modelId": "deepseek/deepseek-v4.1-flash",
+      "provider": "OpenRouter / deepseek",
+      "track": "openrouter",
+      "status": "partial",
+      "n": 4,
+      "accuracy": 1.0,
+      "accuracyCI95": [
+        0.5100999795960008,
+        1
+      ],
+      "correct": 4,
+      "costUsdPer1000": 0.0659496,
+      "medianLatencyMs": 1020.0,
+      "p95LatencyMs": 1659,
+      "failureRate": 0.0,
+      "coverage": 1.0,
+      "routes": [
+        "Alibaba",
+        "River"
+      ],
+      "freeCatalog": false
+    }
+  ]
+}
