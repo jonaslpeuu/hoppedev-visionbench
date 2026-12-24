@@ -1,0 +1,646 @@
+{
+  "status": "pilot",
+  "protocolVersion": "openrouter-pilot-1",
+  "datasetVersion": "cc0-20-pilot",
+  "promptSha256": "a3dd6e37018e32bb6be9385f095b78b28416b3a260e70cb44e481ea357ccf8f8",
+  "labelReview": "source metadata; independent visual review pending",
+  "requestCount": 600,
+  "modelCount": 30,
+  "reportedSpendUsd": 0.00878879364,
+  "unreportedCostReserveUsd": 0.10612882399999986,
+  "budgetUsd": 0.45,
+  "results": [
+    {
+      "model": "Google: Gemma 4 26B A4B  (free)",
+      "modelId": "google/gemma-4-26b-a4b-it:free",
+      "provider": "OpenRouter / google",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.4,
+      "accuracyCI95": [
+        0.21880396741419272,
+        0.613422057684794
+      ],
+      "correct": 8,
+      "costUsdPer1000": null,
+      "medianLatencyMs": 2318.5,
+      "p95LatencyMs": 2602,
+      "failureRate": 0.5,
+      "coverage": 0.45,
+      "routes": [
+        "Google AI Studio"
+      ]
+    },
+    {
+      "model": "Google: Gemma 4 31B (free)",
+      "modelId": "google/gemma-4-31b-it:free",
+      "provider": "OpenRouter / google",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.05,
+      "accuracyCI95": [
+        0.008881219432873136,
+        0.23613589351256675
+      ],
+      "correct": 1,
+      "costUsdPer1000": null,
+      "medianLatencyMs": 13179,
+      "p95LatencyMs": 13179,
+      "failureRate": 0.95,
+      "coverage": 0.05,
+      "routes": [
+        "Google AI Studio"
+      ]
+    },
+    {
+      "model": "NVIDIA: Nemotron 3 Nano Omni (free)",
+      "modelId": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "provider": "OpenRouter / nvidia",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.16113012549493322
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": []
+    },
+    {
+      "model": "NVIDIA: Nemotron 3.5 Super VL (free)",
+      "modelId": "nvidia/nemotron-3.5-super-vl:free",
+      "provider": "OpenRouter / nvidia",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.16113012549493322
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": []
+    },
+    {
+      "model": "Particle AI: Particle-1 (free)",
+      "modelId": "particle-ai/particle-1:free",
+      "provider": "OpenRouter / particle-ai",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.16113012549493322
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": []
+    },
+    {
+      "model": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "OpenRouter / deepseek",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.8,
+      "accuracyCI95": [
+        0.5839782779742401,
+        0.9193436467288
+      ],
+      "correct": 16,
+      "costUsdPer1000": 0.0183408,
+      "medianLatencyMs": 780.5,
+      "p95LatencyMs": 1120,
+      "failureRate": 0.0,
+      "coverage": 1.0,
+      "routes": [
+        "PrimaLabs"
+      ]
+    },
+    {
+      "model": "DeepSeek: DeepSeek Flash Latest",
+      "modelId": "~deepseek/deepseek-flash-latest",
+      "provider": "OpenRouter / ~deepseek",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.8,
+      "accuracyCI95": [
+        0.5839782779742401,
+        0.9193436467288
+      ],
+      "correct": 16,
+      "costUsdPer1000": 0.017594000000000002,
+      "medianLatencyMs": 1056.5,
+      "p95LatencyMs": 1928,
+      "failureRate": 0.0,
+      "coverage": 1.0,
+      "routes": [
+        "PrimaLabs"
+      ]
+    },
+    {
+      "model": "Qwen: Qwen4 35B A3B",
+      "modelId": "qwen/qwen4-35b-a3b",
+      "provider": "OpenRouter / qwen",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.65,
+      "accuracyCI95": [
+        0.43285051021946463,
+        0.8188104521320554
+      ],
+      "correct": 13,
+      "costUsdPer1000": null,
+      "medianLatencyMs": 1266.0,
+      "p95LatencyMs": 6467,
+      "failureRate": 0.2,
+      "coverage": 0.75,
+      "routes": [
+        "Venice"
+      ]
+    },
+    {
+      "model": "Z.ai: GLM 5.3 Flash (batch)",
+      "modelId": "z-ai/glm-5.3-flash:batch",
+      "provider": "OpenRouter / z-ai",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.16113012549493322
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": []
+    },
+    {
+      "model": "Thinking Machines: Inkling 2 Mini",
+      "modelId": "thinkingmachines/inkling-2-mini",
+      "provider": "OpenRouter / thinkingmachines",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.45,
+      "accuracyCI95": [
+        0.25819502085709295,
+        0.6579179916924003
+      ],
+      "correct": 9,
+      "costUsdPer1000": 0.0284526,
+      "medianLatencyMs": 2722.0,
+      "p95LatencyMs": 8223,
+      "failureRate": 0.4,
+      "coverage": 0.6,
+      "routes": [
+        "Darkbloom"
+      ]
+    },
+    {
+      "model": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "provider": "OpenRouter / deepseek",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.16113012549493322
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": []
+    },
+    {
+      "model": "Qwen: Qwen3.7 Flash",
+      "modelId": "qwen/qwen3.7-flash",
+      "provider": "OpenRouter / qwen",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.85,
+      "accuracyCI95": [
+        0.6395767041130426,
+        0.9476322080405041
+      ],
+      "correct": 17,
+      "costUsdPer1000": 0.026855,
+      "medianLatencyMs": 1130.0,
+      "p95LatencyMs": 1330,
+      "failureRate": 0.0,
+      "coverage": 1.0,
+      "routes": [
+        "Alibaba"
+      ]
+    },
+    {
+      "model": "Qwen: Qwen4 35B A3B (TEE)",
+      "modelId": "qwen/qwen4-35b-a3b:tee",
+      "provider": "OpenRouter / qwen",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.85,
+      "accuracyCI95": [
+        0.6395767041130426,
+        0.9476322080405041
+      ],
+      "correct": 17,
+      "costUsdPer1000": 0.02760885,
+      "medianLatencyMs": 880.0,
+      "p95LatencyMs": 1068,
+      "failureRate": 0.0,
+      "coverage": 0.95,
+      "routes": [
+        "Cohere"
+      ]
+    },
+    {
+      "model": "Qwen: Qwen4 35B A3B (batch)",
+      "modelId": "qwen/qwen4-35b-a3b:batch",
+      "provider": "OpenRouter / qwen",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.16113012549493322
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": []
+    },
+    {
+      "model": "Google: Gemma 4 26B A4B  (TEE)",
+      "modelId": "google/gemma-4-26b-a4b-it:tee",
+      "provider": "OpenRouter / google",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.85,
+      "accuracyCI95": [
+        0.6395767041130426,
+        0.9476322080405041
+      ],
+      "correct": 17,
+      "costUsdPer1000": 0.020335612,
+      "medianLatencyMs": 819.5,
+      "p95LatencyMs": 1075,
+      "failureRate": 0.0,
+      "coverage": 1.0,
+      "routes": [
+        "Cohere"
+      ]
+    },
+    {
+      "model": "Tencent: Hy4 flash",
+      "modelId": "tencent/hy4-flash",
+      "provider": "OpenRouter / tencent",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.85,
+      "accuracyCI95": [
+        0.6395767041130426,
+        0.9476322080405041
+      ],
+      "correct": 17,
+      "costUsdPer1000": 0.0171295,
+      "medianLatencyMs": 799.0,
+      "p95LatencyMs": 982,
+      "failureRate": 0.0,
+      "coverage": 1.0,
+      "routes": [
+        "Fireworks"
+      ]
+    },
+    {
+      "model": "Tencent: Hy4.1 flash",
+      "modelId": "tencent/hy4.1-flash",
+      "provider": "OpenRouter / tencent",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.85,
+      "accuracyCI95": [
+        0.6395767041130426,
+        0.9476322080405041
+      ],
+      "correct": 17,
+      "costUsdPer1000": 0.029840500000000002,
+      "medianLatencyMs": 2886.0,
+      "p95LatencyMs": 3612,
+      "failureRate": 0.0,
+      "coverage": 1.0,
+      "routes": [
+        "Tencent"
+      ]
+    },
+    {
+      "model": "DeepSeek: DeepSeek V4.1 Flash 1017 (batch)",
+      "modelId": "deepseek/deepseek-v4.1-flash-1017:batch",
+      "provider": "OpenRouter / deepseek",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.16113012549493322
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": []
+    },
+    {
+      "model": "ScaleDown: Extract",
+      "modelId": "scaledown/extract",
+      "provider": "OpenRouter / scaledown",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.16113012549493322
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": []
+    },
+    {
+      "model": "ScaleDown: Summarize",
+      "modelId": "scaledown/summarize",
+      "provider": "OpenRouter / scaledown",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.25,
+      "accuracyCI95": [
+        0.11186005278940309,
+        0.4687050099580636
+      ],
+      "correct": 5,
+      "costUsdPer1000": null,
+      "medianLatencyMs": 11405.5,
+      "p95LatencyMs": 14284,
+      "failureRate": 0.65,
+      "coverage": 0.35,
+      "routes": [
+        "ScaleDown"
+      ]
+    },
+    {
+      "model": "Google: Gemma 3 4B",
+      "modelId": "google/gemma-3-4b-it",
+      "provider": "OpenRouter / google",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.8,
+      "accuracyCI95": [
+        0.5839782779742401,
+        0.9193436467288
+      ],
+      "correct": 16,
+      "costUsdPer1000": 0.0245935,
+      "medianLatencyMs": 614.5,
+      "p95LatencyMs": 718,
+      "failureRate": 0.05,
+      "coverage": 0.95,
+      "routes": [
+        "Parasail"
+      ]
+    },
+    {
+      "model": "DeepSeek: DeepSeek V4.1 Flash (batch)",
+      "modelId": "deepseek/deepseek-v4.1-flash:batch",
+      "provider": "OpenRouter / deepseek",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.16113012549493322
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": []
+    },
+    {
+      "model": "Google: Gemma 3 12B",
+      "modelId": "google/gemma-3-12b-it",
+      "provider": "OpenRouter / google",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.3,
+      "accuracyCI95": [
+        0.14547527396899385,
+        0.5189767762289793
+      ],
+      "correct": 6,
+      "costUsdPer1000": 0.037798,
+      "medianLatencyMs": 1004.0,
+      "p95LatencyMs": 1721,
+      "failureRate": 0.7,
+      "coverage": 0.3,
+      "routes": [
+        "DeepInfra"
+      ]
+    },
+    {
+      "model": "Mistral: Mistral 5 Nano",
+      "modelId": "mistralai/mistral-5-nano",
+      "provider": "OpenRouter / mistralai",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.16113012549493322
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": []
+    },
+    {
+      "model": "Anthropic: Claude Haiku 5.5 (batch)",
+      "modelId": "anthropic/claude-haiku-5.5:batch",
+      "provider": "OpenRouter / anthropic",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.16113012549493322
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": []
+    },
+    {
+      "model": "OpenAI: GPT-6 Luna Pro (batch)",
+      "modelId": "openai/gpt-6-luna-pro:batch",
+      "provider": "OpenRouter / openai",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.16113012549493322
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": []
+    },
+    {
+      "model": "OpenAI: GPT-6 Luna (batch)",
+      "modelId": "openai/gpt-6-luna:batch",
+      "provider": "OpenRouter / openai",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.16113012549493322
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": []
+    },
+    {
+      "model": "Subquadratic: SubQ Savant 1.5",
+      "modelId": "subquadratic/subq-savant-1.5",
+      "provider": "OpenRouter / subquadratic",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.0,
+      "accuracyCI95": [
+        0,
+        0.16113012549493322
+      ],
+      "correct": 0,
+      "costUsdPer1000": null,
+      "medianLatencyMs": null,
+      "p95LatencyMs": null,
+      "failureRate": 1.0,
+      "coverage": 0.0,
+      "routes": []
+    },
+    {
+      "model": "Amazon: Nova Lite 1.0",
+      "modelId": "amazon/nova-lite-v1",
+      "provider": "OpenRouter / amazon",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.25,
+      "accuracyCI95": [
+        0.11186005278940309,
+        0.4687050099580636
+      ],
+      "correct": 5,
+      "costUsdPer1000": 0.07136100000000001,
+      "medianLatencyMs": 771.0,
+      "p95LatencyMs": 1062,
+      "failureRate": 0.7,
+      "coverage": 0.3,
+      "routes": [
+        "Amazon Bedrock"
+      ]
+    },
+    {
+      "model": "Thinking Machines: Inkling 2 Mini (TEE)",
+      "modelId": "thinkingmachines/inkling-2-mini:tee",
+      "provider": "OpenRouter / thinkingmachines",
+      "track": "openrouter",
+      "status": "complete",
+      "n": 20,
+      "accuracy": 0.75,
+      "accuracyCI95": [
+        0.5312949900419365,
+        0.888139947210597
+      ],
+      "correct": 15,
+      "costUsdPer1000": 0.08722031999999999,
+      "medianLatencyMs": 2875.0,
+      "p95LatencyMs": 4125,
+      "failureRate": 0.05,
+      "coverage": 0.95,
+      "routes": [
+        "Chutes"
+      ]
+    }
+  ]
+}
