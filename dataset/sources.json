@@ -1,0 +1,274 @@
+[
+  {
+    "id": "vb-001",
+    "file": "TG Computer Mouse.jpg",
+    "label": "computer mouse",
+    "aliases": [
+      "mouse",
+      "computer mouse",
+      "wired mouse",
+      "optical mouse"
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:TG_Computer_Mouse.jpg",
+    "labelBasis": "Commons title/description; manual independent image review pending"
+  },
+  {
+    "id": "vb-002",
+    "file": "Black Computer keyboard.jpg",
+    "label": "keyboard",
+    "aliases": [
+      "keyboard",
+      "computer keyboard",
+      "gaming keyboard"
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_Computer_keyboard.jpg",
+    "labelBasis": "Commons title/description; manual independent image review pending"
+  },
+  {
+    "id": "vb-003",
+    "file": "Cucumber fresh from harvest.jpg",
+    "label": "cucumber",
+    "aliases": [
+      "cucumber",
+      "cucumbers"
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cucumber_fresh_from_harvest.jpg",
+    "labelBasis": "Commons title/description; manual independent image review pending"
+  },
+  {
+    "id": "vb-004",
+    "file": "Scissors - public domain 01.jpg",
+    "label": "scissors",
+    "aliases": [
+      "scissors",
+      "pair of scissors",
+      "shears",
+      "shoe making scissors",
+      "shoemaking scissors"
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Scissors_-_public_domain_01.jpg",
+    "labelBasis": "Commons title/description; manual independent image review pending"
+  },
+  {
+    "id": "vb-005",
+    "file": "Esslöffel und Teelöffel.JPG",
+    "label": "spoon",
+    "aliases": [
+      "spoon",
+      "spoons",
+      "teaspoon",
+      "tablespoon",
+      "teaspoons",
+      "tablespoons"
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Essl%C3%B6ffel_und_Teel%C3%B6ffel.JPG",
+    "labelBasis": "Commons title/description; manual independent image review pending"
+  },
+  {
+    "id": "vb-006",
+    "file": "Apple fruit in illorin.jpg",
+    "label": "apple",
+    "aliases": [
+      "apple",
+      "apples",
+      "apple fruit"
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple_fruit_in_illorin.jpg",
+    "labelBasis": "Commons title/description; manual independent image review pending"
+  },
+  {
+    "id": "vb-007",
+    "file": "Ripe-bananas.jpg",
+    "label": "banana",
+    "aliases": [
+      "banana",
+      "bananas",
+      "bunch of bananas"
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ripe-bananas.jpg",
+    "labelBasis": "Commons title/description; manual independent image review pending"
+  },
+  {
+    "id": "vb-008",
+    "file": "Fresh orange carrots.jpg",
+    "label": "carrot",
+    "aliases": [
+      "carrot",
+      "carrots",
+      "bunch of carrots"
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fresh_orange_carrots.jpg",
+    "labelBasis": "Commons title/description; manual independent image review pending"
+  },
+  {
+    "id": "vb-009",
+    "file": "Screwdriver Phillips.jpg",
+    "label": "screwdriver",
+    "aliases": [
+      "screwdriver",
+      "phillips screwdriver",
+      "crosshead screwdriver",
+      "phillips head screwdriver"
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Screwdriver_Phillips.jpg",
+    "labelBasis": "Commons title/description; manual independent image review pending"
+  },
+  {
+    "id": "vb-010",
+    "file": "Calculator-TI-30XA-rev2015.jpg",
+    "label": "calculator",
+    "aliases": [
+      "calculator",
+      "scientific calculator",
+      "electronic calculator"
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Calculator-TI-30XA-rev2015.jpg",
+    "labelBasis": "Commons title/description; manual independent image review pending"
+  },
+  {
+    "id": "vb-011",
+    "file": "Toothbrush.jpg",
+    "label": "toothbrush",
+    "aliases": [
+      "toothbrush",
+      "manual toothbrush",
+      "bristle toothbrush"
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Toothbrush.jpg",
+    "labelBasis": "Commons title/description; manual independent image review pending"
+  },
+  {
+    "id": "vb-012",
+    "file": "Abstract photography umbrella.jpg",
+    "label": "umbrella",
+    "aliases": [
+      "umbrella",
+      "parasol"
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Abstract_photography_umbrella.jpg",
+    "labelBasis": "Commons title/description; manual independent image review pending"
+  },
+  {
+    "id": "vb-013",
+    "file": "Computer.jpg",
+    "label": "computer",
+    "aliases": [
+      "computer",
+      "desktop computer",
+      "computer monitor",
+      "monitor",
+      "pc",
+      "desktop pc"
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Computer.jpg",
+    "labelBasis": "Commons title/description; manual independent image review pending"
+  },
+  {
+    "id": "vb-014",
+    "file": "ComputerMouseCloseup.jpg",
+    "label": "computer mouse",
+    "aliases": [
+      "mouse",
+      "computer mouse",
+      "optical mouse",
+      "wired mouse",
+      "wireless mouse"
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ComputerMouseCloseup.jpg",
+    "labelBasis": "Commons title/description; manual independent image review pending"
+  },
+  {
+    "id": "vb-015",
+    "file": "Keyboard BTC.jpg",
+    "label": "keyboard",
+    "aliases": [
+      "keyboard",
+      "computer keyboard",
+      "pc keyboard"
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Keyboard_BTC.jpg",
+    "labelBasis": "Commons title/description; manual independent image review pending"
+  },
+  {
+    "id": "vb-016",
+    "file": "Bunch of bananna.jpg",
+    "label": "banana",
+    "aliases": [
+      "banana",
+      "bananas",
+      "bunch of bananas"
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bunch_of_bananna.jpg",
+    "labelBasis": "Commons title/description; manual independent image review pending"
+  },
+  {
+    "id": "vb-017",
+    "file": "Deli calculator.jpg",
+    "label": "calculator",
+    "aliases": [
+      "calculator",
+      "scientific calculator",
+      "electronic calculator"
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Deli_calculator.jpg",
+    "labelBasis": "Commons title/description; manual independent image review pending"
+  },
+  {
+    "id": "vb-018",
+    "file": "Jonagold (apple) 1.jpg",
+    "label": "apple",
+    "aliases": [
+      "apple",
+      "apples",
+      "apple fruit",
+      "jonagold apple"
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jonagold_(apple)_1.jpg",
+    "labelBasis": "Commons title/description; manual independent image review pending"
+  },
+  {
+    "id": "vb-019",
+    "file": "L-shaped screwdriver.jpg",
+    "label": "screwdriver",
+    "aliases": [
+      "screwdriver",
+      "l shaped screwdriver",
+      "offset screwdriver",
+      "right angle screwdriver"
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:L-shaped_screwdriver.jpg",
+    "labelBasis": "Commons title/description; manual independent image review pending"
+  },
+  {
+    "id": "vb-020",
+    "file": "GamingKeyboard.jpg",
+    "label": "keyboard",
+    "aliases": [
+      "keyboard",
+      "gaming keyboard",
+      "computer keyboard"
+    ],
+    "license": "CC0-1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:GamingKeyboard.jpg",
+    "labelBasis": "Commons title/description; manual independent image review pending"
+  }
+]
